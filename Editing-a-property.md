@@ -4,4 +4,4 @@ To edit a property simply click on the button of the property for which you want
 
 And you will be given a form for which you can edit for the property.
 
-[Insert image of edit form here]
+![Insert image of edit form here](https://github.com/NicholasNagy/SOEN343Component/blob/master/assets/EditPropertyForm.PNG)
