@@ -1,5 +1,5 @@
 You will be able to view the details of any property by clicking on the button to view details.
 
-[Insert image with mouse over view property button]
+![Display view details button](https://github.com/NicholasNagy/SOEN343Component/blob/master/assets/viewDetailsButton.png)
 
-[Insert image with property details]
+![Display property details](https://github.com/NicholasNagy/SOEN343Component/blob/master/assets/viewDetails.png)
